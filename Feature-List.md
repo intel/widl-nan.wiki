@@ -34,6 +34,7 @@
 
 # Features Already in Our Radar
 - Views of ArrayBuffer, used as 1st-class citizen type
+- `stringifier` keyword
 - JavaScript exception handling inside C++
 
 # Features We Won't Do
