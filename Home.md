@@ -23,6 +23,8 @@ Then you might benefit from this WIDL-NAN tool.
 
 # WIDL-NAN Feature List
 
+`WIDL-NAN` tool only supports a practical subset of WebIDL language. A complete list of supported features can be found in [Feature List](https://github.com/01org/widl-nan/wiki/Feature-List)
+
 # Design Principles
 
 
