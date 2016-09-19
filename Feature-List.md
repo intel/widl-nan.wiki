@@ -37,10 +37,13 @@
 - `Promise` as method return value
 - Worker Thread + EventEmitter (+ `Promise`) model
 - All IDL primitive types (incl. DOMString)
+- `stringifier` keyword
+  - Use of `stringifier` keyword on an attribute
+  - Use of `stringifier` keyword of a method (complete form & short form)
+  - Misuse of `stringifier` keyword: if it occurs multiple times, `ToString()` will still be generated but developer has to do the resolution by themselves.
 
 # Features Already in Our Radar
 - Views of ArrayBuffer, used as 1st-class citizen type
-- `stringifier` keyword
 - JavaScript exception handling inside C++
 
 # Features We Won't Do
